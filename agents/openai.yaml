@@ -1,0 +1,3 @@
+interface:
+  display_name: "需求梳理"
+  short_description: "把模糊需求变成开发可评估的标准需求文档"
