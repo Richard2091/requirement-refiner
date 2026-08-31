@@ -1,5 +1,7 @@
 # 需求规格梳理
 
+本仓库同时提供 `requirements-rewriter` 技能，用于在不改变业务含义的前提下重组和精简已有需求 Markdown。
+
 以产品经理/使用者的需求描述为主要依据，结合可选原型，识别页面、功能、控件、业务规则、交互、状态、权限、数据和异常边界，生成结构化、可研发、可测试的需求规格说明。
 
 ## 适用场景
@@ -55,6 +57,26 @@ $CODEX_HOME/skills/requirement-refiner/
 - `references/`
 
 安装后重新打开 Codex 或刷新技能列表，即可使用“需求梳理”技能。具体加载方式以当前 Codex 环境为准。
+
+### requirements-rewriter
+
+```text
+requirements-rewriter/
+├─ SKILL.md
+├─ agents/
+│  └─ openai.yaml
+└─ references/
+   └─ rewrite-guidelines.md
+```
+
+安装 `requirements-rewriter` 时，将该目录复制或链接到：
+
+```text
+$CODEX_HOME/skills/requirements-rewriter/
+```
+
+该技能默认生成原文件名加 `-人工友好版.md` 的新文档，不覆盖原文。
+
 ## 目录结构
 
 ```text
