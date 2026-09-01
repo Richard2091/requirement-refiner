@@ -1,6 +1,6 @@
 # 需求规格梳理
 
-以产品经理/使用者的需求描述为主要依据，结合可选原型，识别页面、功能、控件、业务规则、交互、状态、权限、数据和异常边界，生成结构化、可研发、可测试的需求规格说明。
+以产品经理/使用者的需求描述为主要依据，结合可选原型，识别页面、功能、控件、业务规则、交互、状态、权限、数据和异常边界，生成模块化、无冗余、可研发、可测试的需求规格说明。
 
 ## 适用场景
 
@@ -9,6 +9,7 @@
 - 将交互行为、状态流转和权限分配整理为可研发规格。
 - 生成面向研发和测试人员的需求规格说明，既能落地实现，也能据此编写用例和验证。
 - 对输入素材没有提供的规则统一标记为“待产品确认”。产物面向研发和测试人员。
+- 把已有需求文档改写为模块化、易读版本。
 
 ## 核心能力
 
@@ -21,6 +22,7 @@
 - 多角色权限矩阵输出
 - 异常结果、用户提示和恢复方式整理
 - 数据来源、去向和展示规则整理
+- 按模块组织规格，压缩冗余、保持单一权威表述
 - 需求完整性校验
 
 ## 使用方式
@@ -36,7 +38,7 @@
   → 数据/字段规则
   → 异常边界
   → 验收标准
-  → 需求规格说明
+  → 模块化需求规格说明
   → 完整性校验
 ```
 
@@ -65,6 +67,7 @@ $CODEX_HOME/skills/requirement-refiner/
    ├─ workflow.md
    ├─ extraction-rules.md
    ├─ output-template.md
+   ├─ writing-guidelines.md
    ├─ validation-checklist.md
    └─ examples/
       ├─ example-requirement.md
@@ -77,7 +80,8 @@ $CODEX_HOME/skills/requirement-refiner/
 | `SKILL.md` | 技能入口、核心原则和总工作流 |
 | `references/workflow.md` | 从输入素材到需求规格说明的处理阶段 |
 | `references/extraction-rules.md` | 控件、字段、交互、状态、权限和异常规则 |
-| `references/output-template.md` | 需求规格说明的默认输出结构 |
+| `references/output-template.md` | 需求规格说明的模块优先输出结构 |
+| `references/writing-guidelines.md` | 生成与改写时的写作与组织规范 |
 | `references/validation-checklist.md` | 交付前完整性校验清单 |
 | `references/examples/` | 正常、原型驱动和未知规则处理示例 |
 
